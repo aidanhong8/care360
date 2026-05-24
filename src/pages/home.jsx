@@ -1,5 +1,6 @@
 import { Parallax } from 'react-scroll-parallax';
 import { motion } from 'framer-motion';
+import homeimg from './home.jpg'
 
 export default function Home() {
   return (
@@ -27,7 +28,7 @@ export default function Home() {
       {/* About Section */}
       <section className="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-12">
         <motion.img
-          src="/images/about.jpg"
+          src={homeimg}
           alt="Nutrition Consultation"
           className="rounded-2xl shadow-lg"
           initial={{ opacity: 0, x: -50 }}
